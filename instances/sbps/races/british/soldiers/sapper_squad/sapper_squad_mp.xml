@@ -41,13 +41,15 @@
 						<bool name="tacmap_team_only" value="False" />
 						<int name="ui_priority" value="46" />
 						<bool name="use_random_entity_speaker" value="False" />
-						<icon name="portrait_name_winter" value="Icons_portraits_unit_british_engineer_w_portrait" />
+						<icon name="portrait_name_winter"
+							value="Icons_portraits_unit_british_engineer_w_portrait" />
 						<group name="speaker_specific_alt">
 							<string name="code_1" value="" />
 							<string name="code_2" value="" />
 							<string name="code_3" value="" />
 						</group>
-						<icon name="portrait_name_summer" value="Icons_portraits_unit_british_engineer_s_portrait" />
+						<icon name="portrait_name_summer"
+							value="Icons_portraits_unit_british_engineer_s_portrait" />
 						<float name="minimap_texture_scale" value="1" />
 						<locstring name="brief_text" value="11083366" />
 						<locstring name="screen_name_short" value="0" />
@@ -55,7 +57,8 @@
 						<bool name="decoratable" value="True" />
 						<bool name="show_in_build_log" value="True" />
 						<bool name="speaker_highest_priority" value="False" />
-						<icon name="symbol_icon_name" value="Icons_symbols_unit_british_sappers_symbol" />
+						<icon name="symbol_icon_name"
+							value="Icons_symbols_unit_british_sappers_symbol" />
 						<enum name="ui_style" value="default" />
 						<string name="cover_level_icon_postfix" value="" />
 					</group>
@@ -71,11 +74,14 @@
 			<float name="combat_follower_cover_search_radius" value="1" />
 			<group name="cover_formation_table">
 				<instance_reference name="tp_defcover" value="squad_formations\new_reinforced_wedge" />
-				<instance_reference name="tp_defcover_narrow" value="squad_formations\new_reinforced_wedge" />
+				<instance_reference name="tp_defcover_narrow"
+					value="squad_formations\new_reinforced_wedge" />
 				<instance_reference name="tp_garrison_cover" value="squad_formations\default" />
 				<instance_reference name="tp_garrison_halftrack" value="squad_formations\default" />
-				<instance_reference name="tp_heavy" value="squad_formations\new_reinforced_wedge_cover" />
-				<instance_reference name="tp_light" value="squad_formations\new_reinforced_wedge_cover" />
+				<instance_reference name="tp_heavy"
+					value="squad_formations\new_reinforced_wedge_cover" />
+				<instance_reference name="tp_light"
+					value="squad_formations\new_reinforced_wedge_cover" />
 				<instance_reference name="tp_negative" value="squad_formations\new_reinforced_wedge" />
 				<instance_reference name="tp_open" value="squad_formations\new_reinforced_wedge" />
 				<instance_reference name="tp_smoke" value="squad_formations\new_reinforced_wedge" />
@@ -85,7 +91,8 @@
 				<instance_reference name="tp_z_emplacement" value="squad_formations\default" />
 				<instance_reference name="tp_z_ice" value="squad_formations\new_reinforced_wedge" />
 				<instance_reference name="tp_z_snow" value="squad_formations\new_reinforced_wedge" />
-				<instance_reference name="tp_zz_deep_snow" value="squad_formations\new_reinforced_wedge" />
+				<instance_reference name="tp_zz_deep_snow"
+					value="squad_formations\new_reinforced_wedge" />
 				<instance_reference name="tp_zz_mud" value="squad_formations\new_reinforced_wedge" />
 				<instance_reference name="tp_zz_team_weapon_heavy" value="squad_formations\default" />
 			</group>
@@ -162,7 +169,8 @@
 			<list name="unit_list">
 				<group name="loadout_data">
 					<float name="num" value="4" />
-					<instance_reference name="type" value="ebps\races\british\soldiers\sapper\sapper_mp" />
+					<instance_reference name="type"
+						value="ebps\races\british\soldiers\sapper\sapper_mp" />
 				</group>
 			</list>
 			<float name="squad_female_chance" value="0" />
@@ -176,8 +184,10 @@
 		<template_reference name="squadexts" value="sbpextensions\squad_upgrade_ext">
 			<float name="number_of_slots" value="-1" />
 			<list name="upgrades">
-				<instance_reference name="upgrade" value="upgrade\british\items\sappers_minesweeper_upgrade_mp" />
-				<instance_reference name="upgrade" value="upgrade\british\items\sappers_heavy_squad_mp" />
+				<instance_reference name="upgrade"
+					value="upgrade\british\items\sappers_minesweeper_upgrade_mp" />
+				<instance_reference name="upgrade"
+					value="upgrade\british\items\sappers_heavy_squad_mp" />
 				<instance_reference name="upgrade" value="upgrade\british\items\sapper_flamethrower" />
 			</list>
 		</template_reference>
@@ -260,32 +270,38 @@
 						<float name="duration" value="0" />
 						<bool name="permanent" value="False" />
 						<list name="modifiers">
-							<template_reference name="modifier" value="modifiers\capture_enable_squad_modifier">
+							<template_reference name="modifier"
+								value="modifiers\capture_enable_squad_modifier">
 								<enum name="application_type" value="apply_to_squad" />
 								<bool name="exclusive" value="False" />
 								<string name="modifier_id" value="" />
 								<string name="target_type_name" value="" />
 								<enum name="usage_type" value="enable" />
 								<float name="value" value="-1" />
-								<instance_reference name="tooltip" value="modifier_tooltip\capture_enable_squad_modifier" />
+								<instance_reference name="tooltip"
+									value="modifier_tooltip\capture_enable_squad_modifier" />
 							</template_reference>
-							<template_reference name="modifier" value="modifiers\enable_weapon_modifier">
+							<template_reference name="modifier"
+								value="modifiers\enable_weapon_modifier">
 								<enum name="application_type" value="apply_to_weapon" />
 								<bool name="exclusive" value="False" />
 								<string name="modifier_id" value="" />
 								<string name="target_type_name" value="hardpoint_01" />
 								<enum name="usage_type" value="enable" />
 								<float name="value" value="-1" />
-								<instance_reference name="tooltip" value="modifier_tooltip\enable_weapon_modifier" />
+								<instance_reference name="tooltip"
+									value="modifier_tooltip\enable_weapon_modifier" />
 							</template_reference>
-							<template_reference name="modifier" value="modifiers\move_enable_modifier">
+							<template_reference name="modifier"
+								value="modifiers\move_enable_modifier">
 								<enum name="application_type" value="apply_to_entity" />
 								<bool name="exclusive" value="False" />
 								<string name="modifier_id" value="" />
 								<string name="target_type_name" value="" />
 								<enum name="usage_type" value="enable" />
 								<float name="value" value="-1" />
-								<instance_reference name="tooltip" value="modifier_tooltip\move_enable_modifier" />
+								<instance_reference name="tooltip"
+									value="modifier_tooltip\move_enable_modifier" />
 							</template_reference>
 						</list>
 						<uniqueid name="id" value="1073741839" />
@@ -300,14 +316,16 @@
 								<float name="duration" value="0" />
 								<bool name="permanent" value="False" />
 								<list name="modifiers">
-									<template_reference name="modifier" value="modifiers\received_accuracy_modifier">
+									<template_reference name="modifier"
+										value="modifiers\received_accuracy_modifier">
 										<enum name="application_type" value="apply_to_entity" />
 										<bool name="exclusive" value="False" />
 										<string name="modifier_id" value="" />
 										<string name="target_type_name" value="" />
 										<enum name="usage_type" value="multiplication" />
 										<float name="value" value="4" />
-										<instance_reference name="tooltip" value="modifier_tooltip\received_accuracy_modifier" />
+										<instance_reference name="tooltip"
+											value="modifier_tooltip\received_accuracy_modifier" />
 									</template_reference>
 								</list>
 								<uniqueid name="id" value="1073741840" />
@@ -330,41 +348,49 @@
 						<float name="duration" value="0" />
 						<bool name="permanent" value="False" />
 						<list name="modifiers">
-							<template_reference name="modifier" value="modifiers\posture_speed_modifier">
+							<template_reference name="modifier"
+								value="modifiers\posture_speed_modifier">
 								<enum name="application_type" value="apply_to_entity" />
 								<bool name="exclusive" value="False" />
 								<string name="modifier_id" value="" />
 								<string name="target_type_name" value="" />
 								<enum name="usage_type" value="addition" />
 								<float name="value" value="-2" />
-								<instance_reference name="tooltip" value="modifier_tooltip\posture_speed_modifier" />
+								<instance_reference name="tooltip"
+									value="modifier_tooltip\posture_speed_modifier" />
 							</template_reference>
-							<template_reference name="modifier" value="modifiers\cooldown_weapon_modifier">
+							<template_reference name="modifier"
+								value="modifiers\cooldown_weapon_modifier">
 								<enum name="application_type" value="apply_to_weapon" />
 								<bool name="exclusive" value="False" />
 								<string name="modifier_id" value="" />
 								<string name="target_type_name" value="hardpoint_01" />
 								<enum name="usage_type" value="multiplication" />
 								<float name="value" value="4" />
-								<instance_reference name="tooltip" value="modifier_tooltip\cooldown_weapon_modifier" />
+								<instance_reference name="tooltip"
+									value="modifier_tooltip\cooldown_weapon_modifier" />
 							</template_reference>
-							<template_reference name="modifier" value="modifiers\reload_weapon_modifier">
+							<template_reference name="modifier"
+								value="modifiers\reload_weapon_modifier">
 								<enum name="application_type" value="apply_to_weapon" />
 								<bool name="exclusive" value="False" />
 								<string name="modifier_id" value="" />
 								<string name="target_type_name" value="hardpoint_01" />
 								<enum name="usage_type" value="multiplication" />
 								<float name="value" value="4" />
-								<instance_reference name="tooltip" value="modifier_tooltip\reload_weapon_modifier" />
+								<instance_reference name="tooltip"
+									value="modifier_tooltip\reload_weapon_modifier" />
 							</template_reference>
-							<template_reference name="modifier" value="modifiers\accuracy_weapon_modifier">
+							<template_reference name="modifier"
+								value="modifiers\accuracy_weapon_modifier">
 								<enum name="application_type" value="apply_to_weapon" />
 								<bool name="exclusive" value="False" />
 								<string name="modifier_id" value="" />
 								<string name="target_type_name" value="hardpoint_01" />
 								<enum name="usage_type" value="multiplication" />
 								<float name="value" value="0.25" />
-								<instance_reference name="tooltip" value="modifier_tooltip\accuracy_weapon_modifier" />
+								<instance_reference name="tooltip"
+									value="modifier_tooltip\accuracy_weapon_modifier" />
 							</template_reference>
 						</list>
 						<uniqueid name="id" value="1073741843" />
@@ -392,7 +418,8 @@
 			</group>
 			<float name="reaction_combat_delay_seconds" value="30" />
 			<string name="squad_ai_sniped_file" value="sniped-reaction-plan-mp" />
-			<template_reference name="can_recrew_abandoned_option" value="options\sbpextensions\squad_combat_behaviour_ext\can_recrew_abandoned">
+			<template_reference name="can_recrew_abandoned_option"
+				value="options\sbpextensions\squad_combat_behaviour_ext\can_recrew_abandoned">
 				<template_reference name="is_mobile_driver_option" value="options\none">
 				</template_reference>
 			</template_reference>
@@ -409,13 +436,15 @@
 					<bool name="no_retrigger" value="False" />
 					<bool name="validate_all_sub_actions" value="True" />
 					<list name="requirement_table">
-						<template_reference name="required" value="requirements\required_player_upgrade">
+						<template_reference name="required"
+							value="requirements\required_player_upgrade">
 							<enum name="reason" value="usage" />
 							<locstring name="ui_name" value="0" />
 							<bool name="is_present" value="True" />
 							<float name="max_completed" value="100" />
 							<float name="min_completed" value="1" />
-							<instance_reference name="upgrade_name" value="upgrade\british\research\company_hammer_mp" />
+							<instance_reference name="upgrade_name"
+								value="upgrade\british\research\company_hammer_mp" />
 						</template_reference>
 					</list>
 					<list name="action_table">
@@ -424,7 +453,8 @@
 							<template_reference name="ui_info" value="tables\ui_info">
 								<locstring name="screen_name" value="11083760" />
 								<locstring name="help_text" value="11090120" />
-								<icon name="icon_name" value="Icons_abilities_ability_british_enable_emergency_war_speed" />
+								<icon name="icon_name"
+									value="Icons_abilities_ability_british_enable_emergency_war_speed" />
 								<string name="hotkey_name" value="" />
 							</template_reference>
 							<uniqueid name="id" value="1073741844" />
@@ -445,12 +475,14 @@
 					<bool name="no_retrigger" value="False" />
 					<bool name="validate_all_sub_actions" value="True" />
 					<list name="requirement_table">
-						<template_reference name="required" value="requirements\required_squad_upgrade">
+						<template_reference name="required"
+							value="requirements\required_squad_upgrade">
 							<enum name="reason" value="usage" />
 							<locstring name="ui_name" value="0" />
 							<bool name="include_queued" value="False" />
 							<bool name="is_present" value="True" />
-							<instance_reference name="upgrade_name" value="upgrade\british\items\sappers_heavy_squad_mp" />
+							<instance_reference name="upgrade_name"
+								value="upgrade\british\items\sappers_heavy_squad_mp" />
 						</template_reference>
 						<template_reference name="required" value="requirements\required_in_state">
 							<enum name="reason" value="usage" />
@@ -486,14 +518,16 @@
 							<float name="duration" value="0" />
 							<bool name="permanent" value="False" />
 							<list name="modifiers">
-								<template_reference name="modifier" value="modifiers\speed_maximum_modifier">
+								<template_reference name="modifier"
+									value="modifiers\speed_maximum_modifier">
 									<enum name="application_type" value="apply_to_entity" />
 									<bool name="exclusive" value="False" />
 									<string name="modifier_id" value="" />
 									<string name="target_type_name" value="" />
 									<enum name="usage_type" value="multiplication" />
 									<float name="value" value="0.75" />
-									<instance_reference name="tooltip" value="modifier_tooltip\speed_maximum_modifier" />
+									<instance_reference name="tooltip"
+										value="modifier_tooltip\speed_maximum_modifier" />
 								</template_reference>
 							</list>
 							<uniqueid name="id" value="1073741846" />
@@ -516,11 +550,13 @@
 					<bool name="no_retrigger" value="False" />
 					<bool name="validate_all_sub_actions" value="False" />
 					<list name="requirement_table">
-						<template_reference name="required" value="requirements\required_any_in_list">
+						<template_reference name="required"
+							value="requirements\required_any_in_list">
 							<enum name="reason" value="usage" />
 							<locstring name="ui_name" value="0" />
 							<list name="requirements">
-								<template_reference name="requirement" value="requirements\required_in_state">
+								<template_reference name="requirement"
+									value="requirements\required_in_state">
 									<enum name="reason" value="usage" />
 									<locstring name="ui_name" value="0" />
 									<bool name="garrisoned" value="True" />
@@ -534,7 +570,8 @@
 									<bool name="suppressed" value="False" />
 									<bool name="camouflaged" value="False" />
 								</template_reference>
-								<template_reference name="requirement" value="requirements\required_in_cover">
+								<template_reference name="requirement"
+									value="requirements\required_in_cover">
 									<enum name="reason" value="usage" />
 									<locstring name="ui_name" value="0" />
 									<group name="cover_type_table">
@@ -548,16 +585,19 @@
 								</template_reference>
 							</list>
 						</template_reference>
-						<template_reference name="required" value="requirements\required_squad_veterancy">
+						<template_reference name="required"
+							value="requirements\required_squad_veterancy">
 							<enum name="reason" value="usage" />
 							<locstring name="ui_name" value="0" />
 							<float name="veterancy_rank" value="1" />
 						</template_reference>
-						<template_reference name="required" value="requirements\required_active_weapon">
+						<template_reference name="required"
+							value="requirements\required_active_weapon">
 							<enum name="reason" value="usage" />
 							<locstring name="ui_name" value="0" />
 							<string name="hardpoint_name" value="hardpoint_01" />
-							<instance_reference name="weapon" value="weapon\british\small_arms\machine_gun\sub_machine_gun\engineer_sten_9mm_smg_mp" />
+							<instance_reference name="weapon"
+								value="weapon\british\small_arms\machine_gun\sub_machine_gun\engineer_sten_9mm_smg_mp" />
 						</template_reference>
 					</list>
 					<list name="action_table">
@@ -565,23 +605,27 @@
 							<float name="duration" value="0" />
 							<bool name="permanent" value="False" />
 							<list name="modifiers">
-								<template_reference name="modifier" value="modifiers\reload_weapon_modifier">
+								<template_reference name="modifier"
+									value="modifiers\reload_weapon_modifier">
 									<enum name="application_type" value="apply_to_weapon" />
 									<bool name="exclusive" value="False" />
 									<string name="modifier_id" value="" />
 									<string name="target_type_name" value="hardpoint_01" />
 									<enum name="usage_type" value="multiplication" />
 									<float name="value" value="0.5" />
-									<instance_reference name="tooltip" value="modifier_tooltip\reload_weapon_modifier" />
+									<instance_reference name="tooltip"
+										value="modifier_tooltip\reload_weapon_modifier" />
 								</template_reference>
-								<template_reference name="modifier" value="modifiers\cooldown_weapon_modifier">
+								<template_reference name="modifier"
+									value="modifiers\cooldown_weapon_modifier">
 									<enum name="application_type" value="apply_to_weapon" />
 									<bool name="exclusive" value="False" />
 									<string name="modifier_id" value="" />
 									<string name="target_type_name" value="hardpoint_01" />
 									<enum name="usage_type" value="multiplication" />
 									<float name="value" value="0.3" />
-									<instance_reference name="tooltip" value="modifier_tooltip\cooldown_weapon_modifier" />
+									<instance_reference name="tooltip"
+										value="modifier_tooltip\cooldown_weapon_modifier" />
 								</template_reference>
 							</list>
 							<uniqueid name="id" value="1073741848" />
@@ -606,12 +650,20 @@
 		<template_reference name="squadexts" value="sbpextensions\squad_ability_ext">
 			<list name="abilities">
 				<instance_reference name="ability" value="abilities\global\cold\blizzard_effect" />
-				<instance_reference name="ability" value="abilities\british\modal_ability\repair_ability\brit_repair_ews_ability_sappers_mp" />
-				<instance_reference name="ability" value="abilities\british\modal_ability\repair_ability\brit_repair_ability_sappers_mp" />
-				<instance_reference name="ability" value="abilities\british\always_on_ability\engineer_cover_combat_bonus" />
-				<instance_reference name="ability" value="abilities\german\toggle_ability\commander_ability\ambush_camo_hold_fire_mp" />
-				<instance_reference name="ability" value="abilities\british\modal_ability\grenades\sapper_heat_grenade_mp" />
-				<instance_reference name="ability" value="abilities\british\modal_ability\salvage_ability\sapper_emplacement_tear_dwon" />
+				<instance_reference name="ability"
+					value="abilities\british\modal_ability\repair_ability\brit_repair_ews_ability_sappers_mp" />
+				<instance_reference name="ability"
+					value="abilities\british\modal_ability\repair_ability\brit_repair_ability_sappers_mp" />
+				<instance_reference name="ability"
+					value="abilities\british\always_on_ability\engineer_cover_combat_bonus" />
+				<instance_reference name="ability"
+					value="abilities\german\toggle_ability\commander_ability\ambush_camo_hold_fire_mp" />
+				<instance_reference name="ability"
+					value="abilities\british\modal_ability\grenades\tommy_mills_bomb_mp" />
+				<instance_reference name="ability"
+					value="abilities\british\modal_ability\grenades\sapper_heat_grenade_mp" />
+				<instance_reference name="ability"
+					value="abilities\british\modal_ability\salvage_ability\sapper_emplacement_tear_dwon" />
 			</list>
 			<bool name="allow_targeted_abilities_whilst_moving" value="False" />
 		</template_reference>
@@ -648,23 +700,27 @@
 				</template_reference>
 			</list>
 			<list name="modifiers">
-				<template_reference name="modifier" value="modifiers\received_suppression_squad_modifier">
+				<template_reference name="modifier"
+					value="modifiers\received_suppression_squad_modifier">
 					<enum name="application_type" value="apply_to_squad" />
 					<bool name="exclusive" value="False" />
 					<string name="modifier_id" value="" />
 					<string name="target_type_name" value="" />
 					<enum name="usage_type" value="multiplication" />
 					<float name="value" value="0" />
-					<instance_reference name="tooltip" value="modifier_tooltip\received_suppression_squad_modifier" />
+					<instance_reference name="tooltip"
+						value="modifier_tooltip\received_suppression_squad_modifier" />
 				</template_reference>
-				<template_reference name="modifier" value="modifiers\reaction_enabled_squad_modifier">
+				<template_reference name="modifier"
+					value="modifiers\reaction_enabled_squad_modifier">
 					<enum name="application_type" value="apply_to_squad" />
 					<bool name="exclusive" value="False" />
 					<string name="modifier_id" value="" />
 					<string name="target_type_name" value="" />
 					<enum name="usage_type" value="enable" />
 					<float name="value" value="-1" />
-					<instance_reference name="tooltip" value="modifier_tooltip\reaction_enabled_squad_modifier" />
+					<instance_reference name="tooltip"
+						value="modifier_tooltip\reaction_enabled_squad_modifier" />
 				</template_reference>
 				<template_reference name="modifier" value="modifiers\posture_speed_modifier">
 					<enum name="application_type" value="apply_to_entity" />
@@ -673,7 +729,8 @@
 					<string name="target_type_name" value="" />
 					<enum name="usage_type" value="addition" />
 					<float name="value" value="2" />
-					<instance_reference name="tooltip" value="modifier_tooltip\posture_speed_modifier" />
+					<instance_reference name="tooltip"
+						value="modifier_tooltip\posture_speed_modifier" />
 				</template_reference>
 				<template_reference name="modifier" value="modifiers\received_accuracy_modifier">
 					<enum name="application_type" value="apply_to_entity" />
@@ -682,7 +739,8 @@
 					<string name="target_type_name" value="" />
 					<enum name="usage_type" value="multiplication" />
 					<float name="value" value="0.4" />
-					<instance_reference name="tooltip" value="modifier_tooltip\received_accuracy_modifier" />
+					<instance_reference name="tooltip"
+						value="modifier_tooltip\received_accuracy_modifier" />
 				</template_reference>
 				<template_reference name="modifier" value="modifiers\capture_enable_squad_modifier">
 					<enum name="application_type" value="apply_to_squad" />
@@ -691,7 +749,8 @@
 					<string name="target_type_name" value="" />
 					<enum name="usage_type" value="enable" />
 					<float name="value" value="-1" />
-					<instance_reference name="tooltip" value="modifier_tooltip\capture_enable_squad_modifier" />
+					<instance_reference name="tooltip"
+						value="modifier_tooltip\capture_enable_squad_modifier" />
 				</template_reference>
 			</list>
 			<bool name="withdraw_only" value="False" />
@@ -733,14 +792,16 @@
 					<float name="duration" value="0" />
 					<bool name="permanent" value="False" />
 					<list name="modifiers">
-						<template_reference name="modifier" value="modifiers\received_accuracy_modifier">
+						<template_reference name="modifier"
+							value="modifiers\received_accuracy_modifier">
 							<enum name="application_type" value="apply_to_entity" />
 							<bool name="exclusive" value="False" />
 							<string name="modifier_id" value="" />
 							<string name="target_type_name" value="" />
 							<enum name="usage_type" value="multiplication" />
 							<float name="value" value="2" />
-							<instance_reference name="tooltip" value="modifier_tooltip\received_accuracy_modifier" />
+							<instance_reference name="tooltip"
+								value="modifier_tooltip\received_accuracy_modifier" />
 						</template_reference>
 					</list>
 					<uniqueid name="id" value="1073741851" />
@@ -748,34 +809,42 @@
 			</list>
 			<list name="construction_groups">
 				<group name="construction_group">
-					<instance_reference name="construction_menu" value="construction_menu\basic_infantry" />
+					<instance_reference name="construction_menu"
+						value="construction_menu\basic_infantry" />
 					<list name="construction_items">
 						<group name="construction_item">
-							<instance_reference name="ebp" value="ebps\races\british\buildings\defensive_structures\brit_mine_mp" />
+							<instance_reference name="ebp"
+								value="ebps\races\british\buildings\defensive_structures\brit_mine_mp" />
 							<int name="ui_position" value="11" />
 						</group>
 						<group name="construction_item">
-							<instance_reference name="ebp" value="ebps\races\soviet\buildings\defensive_structures\barbed_wire_fence__construction__mp" />
+							<instance_reference name="ebp"
+								value="ebps\races\soviet\buildings\defensive_structures\barbed_wire_fence__construction__mp" />
 							<int name="ui_position" value="12" />
 						</group>
 						<group name="construction_item">
-							<instance_reference name="ebp" value="ebps\gameplay\buildable_campfire_mp" />
+							<instance_reference name="ebp"
+								value="ebps\gameplay\buildable_campfire_mp" />
 							<int name="ui_position" value="22" />
 						</group>
 						<group name="construction_item">
-							<instance_reference name="ebp" value="ebps\races\british\buildings\emplacements\brit_3_inch_mortar_emplacement" />
+							<instance_reference name="ebp"
+								value="ebps\races\british\buildings\emplacements\brit_3_inch_mortar_emplacement" />
 							<int name="ui_position" value="14" />
 						</group>
 						<group name="construction_item">
-							<instance_reference name="ebp" value="ebps\races\british\buildings\defensive_structures\brit_forward_hq_mp" />
+							<instance_reference name="ebp"
+								value="ebps\races\british\buildings\defensive_structures\brit_forward_hq_mp" />
 							<int name="ui_position" value="13" />
 						</group>
 						<group name="construction_item">
-							<instance_reference name="ebp" value="ebps\races\british\buildings\emplacements\brit_bofors_40mm_autocannon_mp" />
+							<instance_reference name="ebp"
+								value="ebps\races\british\buildings\emplacements\brit_bofors_40mm_autocannon_mp" />
 							<int name="ui_position" value="22" />
 						</group>
 						<group name="construction_item">
-							<instance_reference name="ebp" value="ebps\races\british\buildings\emplacements\brit_17_pounder_pit_mp" />
+							<instance_reference name="ebp"
+								value="ebps\races\british\buildings\emplacements\brit_17_pounder_pit_mp" />
 							<int name="ui_position" value="21" />
 						</group>
 					</list>
@@ -809,18 +878,21 @@
 								<list name="non_leader_actions">
 								</list>
 								<list name="squad_actions">
-									<template_reference name="action" value="action\apply_modifiers_action">
+									<template_reference name="action"
+										value="action\apply_modifiers_action">
 										<float name="duration" value="0" />
 										<bool name="permanent" value="True" />
 										<list name="modifiers">
-											<template_reference name="modifier" value="modifiers\entity_veterency_experience_modifier">
+											<template_reference name="modifier"
+												value="modifiers\entity_veterency_experience_modifier">
 												<enum name="application_type" value="apply_to_squad" />
 												<bool name="exclusive" value="False" />
 												<string name="modifier_id" value="" />
 												<string name="target_type_name" value="" />
 												<enum name="usage_type" value="multiply_add" />
 												<float name="value" value="0.2" />
-												<instance_reference name="tooltip" value="modifier_tooltip\blank_tooltip" />
+												<instance_reference name="tooltip"
+													value="modifier_tooltip\blank_tooltip" />
 											</template_reference>
 										</list>
 										<uniqueid name="id" value="1073741852" />
@@ -839,34 +911,40 @@
 								<list name="non_leader_actions">
 								</list>
 								<list name="squad_actions">
-									<template_reference name="action" value="action\apply_modifiers_action">
+									<template_reference name="action"
+										value="action\apply_modifiers_action">
 										<float name="duration" value="0" />
 										<bool name="permanent" value="True" />
 										<list name="modifiers">
-											<template_reference name="modifier" value="modifiers\construction_rate">
+											<template_reference name="modifier"
+												value="modifiers\construction_rate">
 												<enum name="application_type" value="apply_to_squad" />
 												<bool name="exclusive" value="False" />
 												<string name="modifier_id" value="" />
 												<string name="target_type_name" value="" />
 												<enum name="usage_type" value="multiplication" />
 												<float name="value" value="1.3" />
-												<instance_reference name="tooltip" value="modifier_tooltip\construction_rate" />
+												<instance_reference name="tooltip"
+													value="modifier_tooltip\construction_rate" />
 											</template_reference>
 										</list>
 										<uniqueid name="id" value="1073741853" />
 									</template_reference>
-									<template_reference name="action" value="action\apply_modifiers_action">
+									<template_reference name="action"
+										value="action\apply_modifiers_action">
 										<float name="duration" value="0" />
 										<bool name="permanent" value="True" />
 										<list name="modifiers">
-											<template_reference name="modifier" value="modifiers\entity_veterency_experience_modifier">
+											<template_reference name="modifier"
+												value="modifiers\entity_veterency_experience_modifier">
 												<enum name="application_type" value="apply_to_squad" />
 												<bool name="exclusive" value="False" />
 												<string name="modifier_id" value="" />
 												<string name="target_type_name" value="" />
 												<enum name="usage_type" value="multiply_add" />
 												<float name="value" value="0.2" />
-												<instance_reference name="tooltip" value="modifier_tooltip\blank_tooltip" />
+												<instance_reference name="tooltip"
+													value="modifier_tooltip\blank_tooltip" />
 											</template_reference>
 										</list>
 										<uniqueid name="id" value="1073741854" />
@@ -885,27 +963,32 @@
 								<list name="non_leader_actions">
 								</list>
 								<list name="squad_actions">
-									<template_reference name="action" value="action\apply_modifiers_action">
+									<template_reference name="action"
+										value="action\apply_modifiers_action">
 										<float name="duration" value="0" />
 										<bool name="permanent" value="True" />
 										<list name="modifiers">
-											<template_reference name="modifier" value="modifiers\squad_cost_manpower_modifier">
+											<template_reference name="modifier"
+												value="modifiers\squad_cost_manpower_modifier">
 												<enum name="application_type" value="apply_to_squad" />
 												<bool name="exclusive" value="False" />
 												<string name="modifier_id" value="" />
 												<string name="target_type_name" value="" />
 												<enum name="usage_type" value="multiplication" />
 												<float name="value" value="0.8846154" />
-												<instance_reference name="tooltip" value="modifier_tooltip\squad_cost_manpower_modifier" />
+												<instance_reference name="tooltip"
+													value="modifier_tooltip\squad_cost_manpower_modifier" />
 											</template_reference>
-											<template_reference name="modifier" value="modifiers\received_accuracy_modifier">
+											<template_reference name="modifier"
+												value="modifiers\received_accuracy_modifier">
 												<enum name="application_type" value="apply_to_squad" />
 												<bool name="exclusive" value="False" />
 												<string name="modifier_id" value="" />
 												<string name="target_type_name" value="" />
 												<enum name="usage_type" value="multiplication" />
 												<float name="value" value="0.66" />
-												<instance_reference name="tooltip" value="modifier_tooltip\received_accuracy_modifier" />
+												<instance_reference name="tooltip"
+													value="modifier_tooltip\received_accuracy_modifier" />
 											</template_reference>
 										</list>
 										<uniqueid name="id" value="1073741855" />
@@ -916,18 +999,21 @@
 										<instance_reference name="upgrade" value="upgrade\max_vet" />
 										<uniqueid name="id" value="1073741856" />
 									</template_reference>
-									<template_reference name="action" value="action\apply_modifiers_action">
+									<template_reference name="action"
+										value="action\apply_modifiers_action">
 										<float name="duration" value="0" />
 										<bool name="permanent" value="True" />
 										<list name="modifiers">
-											<template_reference name="modifier" value="modifiers\entity_veterency_experience_modifier">
+											<template_reference name="modifier"
+												value="modifiers\entity_veterency_experience_modifier">
 												<enum name="application_type" value="apply_to_squad" />
 												<bool name="exclusive" value="False" />
 												<string name="modifier_id" value="" />
 												<string name="target_type_name" value="" />
 												<enum name="usage_type" value="multiply_add" />
 												<float name="value" value="0.2" />
-												<instance_reference name="tooltip" value="modifier_tooltip\blank_tooltip" />
+												<instance_reference name="tooltip"
+													value="modifier_tooltip\blank_tooltip" />
 											</template_reference>
 										</list>
 										<uniqueid name="id" value="1073741857" />
