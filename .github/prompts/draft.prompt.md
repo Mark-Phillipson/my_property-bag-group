@@ -2,5 +2,9 @@
 
   I would like to enable the sappers to be able to throw normal grenades and allow these tommies to throw antitank grenades.
 
-   given the two files can you tell me what edits we need to make to the sapper and tommy files to enable this functionality?
    
+   
+
+   Can we change tommy assault back to normal as at the moment it's very hard to kill it and its firepower is way to powerful and also can we give it a antitank grenade as well?
+
+     note paragraph number two has already been done.
