@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BurnInfoRoot xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<BurnInfo>
+		<BurnInfo>
+			<FileName>C:\mods\my_property bag group\my_tuning.xml</FileName>
+			<FileHash>bc55e2754e7cd2e25a36b201fbde9343</FileHash>
+		</BurnInfo>
+		<BurnInfo>
+			<FileName>C:\mods\my_property bag group\instances\ebps\races\british\soldiers\tommy\tommy_assault_mp.xml</FileName>
+			<FileHash>636c03be2d22c77225b740e0b930a564</FileHash>
+		</BurnInfo>
+		<BurnInfo>
+			<FileName>C:\mods\my_property bag group\locale\english\english.ucs</FileName>
+			<FileHash>f3b25701fe362ec84616a93a45ce9998</FileHash>
+		</BurnInfo>
+		<BurnInfo>
+			<FileName>C:\mods\my_property bag group\my_property bag group Intermediate Cache\Intermediate Files\info\ecb2a2b26618402590f91e8e655cd0c2.info</FileName>
+			<FileHash>519741daed5a882e5dce24af30355eda</FileHash>
+		</BurnInfo>
+	</BurnInfo>
+	<BurnInfoExtendedInfo />
+</BurnInfoRoot>

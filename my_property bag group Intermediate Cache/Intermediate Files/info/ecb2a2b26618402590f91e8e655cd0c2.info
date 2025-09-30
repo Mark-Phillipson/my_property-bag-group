@@ -1,0 +1,6 @@
+hidden = false
+name = "Stronger Assault Inf Section"
+description = "Assault Infantry Section Has Stronger Hit Points and Armour"
+dependencies = 
+{
+}
