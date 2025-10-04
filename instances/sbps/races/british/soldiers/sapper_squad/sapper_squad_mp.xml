@@ -854,8 +854,18 @@
 						</group>
 						<group name="construction_item">
 							<instance_reference name="ebp"
-								value="ebps\races\british\buildings\emplacements\brit_17_pounder_pit_mp" />
+							value="ebps\races\british\buildings\emplacements\brit_17_pounder_pit_mp" />
 							<int name="ui_position" value="21" />
+						</group>
+						<group name="construction_item">
+							<instance_reference name="ebp"
+								value="ebps\races\soviet\buildings\observation_post\observation_post_fuel_mp" />
+							<int name="ui_position" value="32" />
+						</group>
+						<group name="construction_item">
+							<instance_reference name="ebp"
+								value="ebps\races\soviet\buildings\observation_post\observation_post_munition_mp" />
+							<int name="ui_position" value="31" />
 						</group>
 					</list>
 					<enum name="construction_type" value="tp_construction_soviet_engineer_basic" />
