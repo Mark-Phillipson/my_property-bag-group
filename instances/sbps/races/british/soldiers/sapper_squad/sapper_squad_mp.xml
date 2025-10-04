@@ -839,6 +839,16 @@
 						</group>
 						<group name="construction_item">
 							<instance_reference name="ebp"
+								value="ebps\races\german\buildings\defensive_structure\slit_trench_german_mp" />
+							<int name="ui_position" value="11" />
+						</group>
+						<group name="construction_item">
+							<instance_reference name="ebp"
+								value="ebps\races\german\buildings\defensive_structure\bunker\bunker" />
+							<int name="ui_position" value="15" />
+						</group>
+						<group name="construction_item">
+							<instance_reference name="ebp"
 								value="ebps\races\british\buildings\emplacements\brit_bofors_40mm_autocannon_mp" />
 							<int name="ui_position" value="22" />
 						</group>

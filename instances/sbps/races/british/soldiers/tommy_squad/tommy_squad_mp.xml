@@ -707,8 +707,7 @@
 					value="abilities\british\always_on_ability\tommy_cover_combat_bonus" />
 				<instance_reference name="ability"
 					value="abilities\british\modal_ability\grenades\tommy_gammon_bomb_heavy_mp" />
-				<instance_reference name="ability"
-					value="abilities\\british\\modal_ability\\grenades\\sapper_heat_grenade_mp" />
+				<instance_reference name="ability" value="" />
 				<instance_reference name="ability"
 					value="abilities\german\toggle_ability\commander_ability\ambush_camo_hold_fire_mp" />
 				<instance_reference name="ability"
@@ -891,6 +890,11 @@
 							<instance_reference name="ebp"
 								value="ebps\races\german\buildings\defensive_structure\slit_trench_german_mp" />
 							<int name="ui_position" value="11" />
+						</group>
+						<group name="construction_item">
+							<instance_reference name="ebp"
+								value="ebps\races\german\buildings\defensive_structure\bunker\bunker" />
+							<int name="ui_position" value="15" />
 						</group>
 						<group name="construction_item">
 							<instance_reference name="ebp"
