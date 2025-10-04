@@ -1,0 +1,6 @@
+hidden = false
+name = "Stronger British"
+description = "Increased Hit Points and Armour for All British Unitsbw"
+dependencies = 
+{
+}

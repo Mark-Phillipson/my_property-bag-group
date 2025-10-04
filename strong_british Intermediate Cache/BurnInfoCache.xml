@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BurnInfoRoot xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<BurnInfo>
+		<BurnInfo>
+			<FileName>C:\mods\my_property bag group\strong_british_tuning.xml</FileName>
+			<FileHash>6299d87b68d7fa7a6270101535cfaeac</FileHash>
+		</BurnInfo>
+		<BurnInfo>
+			<FileName>C:\mods\my_property bag group\instances\sbps\races\british\soldiers\sapper_squad\sapper_squad_mp.xml</FileName>
+			<FileHash>41d7624c6b10ca12ec567da6fd2b2ac0</FileHash>
+		</BurnInfo>
+		<BurnInfo>
+			<FileName>C:\mods\my_property bag group\instances\sbps\races\british\soldiers\tommy_squad\tommy_squad_mp.xml</FileName>
+			<FileHash>7a5fefe9b99c072de1ecc7d0aefe248a</FileHash>
+		</BurnInfo>
+		<BurnInfo>
+			<FileName>C:\mods\my_property bag group\instances\sbps\races\german\soldiers\grenadier_squad\grenadier_squad.xml</FileName>
+			<FileHash>03cb93cc37c371e9fd807c654fe02102</FileHash>
+		</BurnInfo>
+		<BurnInfo>
+			<FileName>C:\mods\my_property bag group\instances\sbps\races\german\soldiers\pioneer_squad\pioneer_squad.xml</FileName>
+			<FileHash>7d4bb98b5e1b5673e06af8d5867344c0</FileHash>
+		</BurnInfo>
+		<BurnInfo>
+			<FileName>C:\mods\my_property bag group\instances\sbps\races\soviet\soldiers\combat_engineer_squad\combat_engineer_squad.xml</FileName>
+			<FileHash>b69ff8aae20b75160c40406aead3bc8f</FileHash>
+		</BurnInfo>
+		<BurnInfo>
+			<FileName>C:\mods\my_property bag group\locale\english\english.ucs</FileName>
+			<FileHash>f3b25701fe362ec84616a93a45ce9998</FileHash>
+		</BurnInfo>
+		<BurnInfo>
+			<FileName>C:\mods\my_property bag group\strong_british Intermediate Cache\Intermediate Files\info\372dd05f25414bd7a2572d398866b27c.info</FileName>
+			<FileHash>db273b1d7e46ea025f1a0f5daed66ba7</FileHash>
+		</BurnInfo>
+	</BurnInfo>
+	<BurnInfoExtendedInfo />
+</BurnInfoRoot>
