@@ -1,4 +1,4 @@
  this project is a company of heroes 2 mod  that will enhance the tommy and the sapper in the british contingent.
 
- can we make sure the sappers have the ability to create  fuel and munition points  if you look at the tommy's file they already can so you can copy from there
+ If we look at the soviet engineer as a example they have a timed explosive device that they can lay down can we add that to the sapper and the tommy?
  
